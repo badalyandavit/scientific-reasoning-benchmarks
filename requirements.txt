@@ -1,0 +1,7 @@
+openai
+huggingface_hub
+python-dotenv
+datasets
+requests
+tqdm
+matplotlib

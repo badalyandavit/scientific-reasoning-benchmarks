@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scientific-reasoning-benchmarks"
+version = "0.1.0"
+description = "Merged benchmark, orchestration, and donor infrastructure for scientific reasoning evaluations."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai",
+  "huggingface_hub",
+  "python-dotenv",
+  "datasets",
+  "requests",
+  "tqdm",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+hf-local = [
+  "transformers",
+  "torch",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*", "scripts*"]

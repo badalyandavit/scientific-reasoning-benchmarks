@@ -1,0 +1,4576 @@
+{
+  "dataset": {
+    "path": "data/mmlu_redux_test_ok.jsonl",
+    "rows": 5330,
+    "subject_balance": {
+      "field": "subject",
+      "total": 5330,
+      "groups": 57,
+      "min": 43,
+      "median": 97.0,
+      "mean": 93.50877192982456,
+      "max": 100,
+      "max_min_ratio": 2.3255813953488373,
+      "coefficient_of_variation": 0.09762661956674532,
+      "counts": {
+        "abstract_algebra": 89,
+        "anatomy": 99,
+        "astronomy": 94,
+        "business_ethics": 85,
+        "clinical_knowledge": 99,
+        "college_biology": 98,
+        "college_chemistry": 75,
+        "college_computer_science": 97,
+        "college_mathematics": 99,
+        "college_medicine": 87,
+        "college_physics": 100,
+        "computer_security": 97,
+        "conceptual_physics": 92,
+        "econometrics": 97,
+        "electrical_engineering": 98,
+        "elementary_mathematics": 97,
+        "formal_logic": 87,
+        "global_facts": 88,
+        "high_school_biology": 95,
+        "high_school_chemistry": 99,
+        "high_school_computer_science": 100,
+        "high_school_european_history": 91,
+        "high_school_geography": 100,
+        "high_school_government_and_politics": 100,
+        "high_school_macroeconomics": 97,
+        "high_school_mathematics": 100,
+        "high_school_microeconomics": 98,
+        "high_school_physics": 97,
+        "high_school_psychology": 96,
+        "high_school_statistics": 98,
+        "high_school_us_history": 100,
+        "high_school_world_history": 99,
+        "human_aging": 87,
+        "human_sexuality": 81,
+        "international_law": 95,
+        "jurisprudence": 99,
+        "logical_fallacies": 74,
+        "machine_learning": 89,
+        "management": 99,
+        "marketing": 96,
+        "medical_genetics": 100,
+        "miscellaneous": 90,
+        "moral_disputes": 96,
+        "moral_scenarios": 97,
+        "nutrition": 97,
+        "philosophy": 89,
+        "prehistory": 100,
+        "professional_accounting": 92,
+        "professional_law": 82,
+        "professional_medicine": 99,
+        "professional_psychology": 96,
+        "public_relations": 91,
+        "security_studies": 94,
+        "sociology": 98,
+        "us_foreign_policy": 99,
+        "virology": 43,
+        "world_religions": 99
+      },
+      "shares": {
+        "abstract_algebra": 0.016697936210131333,
+        "anatomy": 0.01857410881801126,
+        "astronomy": 0.017636022514071294,
+        "business_ethics": 0.01594746716697936,
+        "clinical_knowledge": 0.01857410881801126,
+        "college_biology": 0.018386491557223265,
+        "college_chemistry": 0.014071294559099437,
+        "college_computer_science": 0.018198874296435272,
+        "college_mathematics": 0.01857410881801126,
+        "college_medicine": 0.016322701688555347,
+        "college_physics": 0.01876172607879925,
+        "computer_security": 0.018198874296435272,
+        "conceptual_physics": 0.01726078799249531,
+        "econometrics": 0.018198874296435272,
+        "electrical_engineering": 0.018386491557223265,
+        "elementary_mathematics": 0.018198874296435272,
+        "formal_logic": 0.016322701688555347,
+        "global_facts": 0.01651031894934334,
+        "high_school_biology": 0.017823639774859287,
+        "high_school_chemistry": 0.01857410881801126,
+        "high_school_computer_science": 0.01876172607879925,
+        "high_school_european_history": 0.01707317073170732,
+        "high_school_geography": 0.01876172607879925,
+        "high_school_government_and_politics": 0.01876172607879925,
+        "high_school_macroeconomics": 0.018198874296435272,
+        "high_school_mathematics": 0.01876172607879925,
+        "high_school_microeconomics": 0.018386491557223265,
+        "high_school_physics": 0.018198874296435272,
+        "high_school_psychology": 0.01801125703564728,
+        "high_school_statistics": 0.018386491557223265,
+        "high_school_us_history": 0.01876172607879925,
+        "high_school_world_history": 0.01857410881801126,
+        "human_aging": 0.016322701688555347,
+        "human_sexuality": 0.015196998123827393,
+        "international_law": 0.017823639774859287,
+        "jurisprudence": 0.01857410881801126,
+        "logical_fallacies": 0.013883677298311446,
+        "machine_learning": 0.016697936210131333,
+        "management": 0.01857410881801126,
+        "marketing": 0.01801125703564728,
+        "medical_genetics": 0.01876172607879925,
+        "miscellaneous": 0.016885553470919325,
+        "moral_disputes": 0.01801125703564728,
+        "moral_scenarios": 0.018198874296435272,
+        "nutrition": 0.018198874296435272,
+        "philosophy": 0.016697936210131333,
+        "prehistory": 0.01876172607879925,
+        "professional_accounting": 0.01726078799249531,
+        "professional_law": 0.015384615384615385,
+        "professional_medicine": 0.01857410881801126,
+        "professional_psychology": 0.01801125703564728,
+        "public_relations": 0.01707317073170732,
+        "security_studies": 0.017636022514071294,
+        "sociology": 0.018386491557223265,
+        "us_foreign_policy": 0.01857410881801126,
+        "virology": 0.008067542213883677,
+        "world_religions": 0.01857410881801126
+      }
+    },
+    "answer_label_balance": {
+      "field": "answer_label",
+      "total": 5330,
+      "groups": 4,
+      "min": 1200,
+      "median": 1330.5,
+      "mean": 1332.5,
+      "max": 1469,
+      "max_min_ratio": 1.2241666666666666,
+      "coefficient_of_variation": 0.07369991927320435,
+      "counts": {
+        "A": 1200,
+        "B": 1296,
+        "C": 1365,
+        "D": 1469
+      },
+      "shares": {
+        "A": 0.225140712945591,
+        "B": 0.24315196998123828,
+        "C": 0.25609756097560976,
+        "D": 0.275609756097561
+      }
+    }
+  },
+  "runs": [
+    {
+      "name": "mmlu_redux_ok_no_tools_gpt_4p1mini/debate",
+      "path": "outputs/mmlu_redux_ok_no_tools_gpt_4p1mini/debate/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.874859287054409,
+      "parse_rate": 0.99906191369606,
+      "invalid_predictions": 5,
+      "macro_precision": 0.8746798904990696,
+      "macro_recall": 0.8749343831902829,
+      "macro_f1": 0.874629713432951,
+      "balanced_accuracy": 0.8749343831902829,
+      "weighted_precision": 0.8762777747087238,
+      "weighted_recall": 0.874859287054409,
+      "weighted_f1": 0.8753963961564432,
+      "subject_macro_accuracy": 0.8746800780662574,
+      "subject_accuracy_std": 0.08135150542773985,
+      "subject_min_accuracy": 0.6363636363636364,
+      "subject_max_accuracy": 0.9897959183673469,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1256,
+          "true_positive": 1064,
+          "precision": 0.8471337579617835,
+          "recall": 0.8866666666666667,
+          "f1": 0.8664495114006515
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1283,
+          "true_positive": 1118,
+          "precision": 0.8713951675759938,
+          "recall": 0.8626543209876543,
+          "f1": 0.8670027142303218
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1364,
+          "true_positive": 1186,
+          "precision": 0.8695014662756598,
+          "recall": 0.8688644688644689,
+          "f1": 0.8691828508611212
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1422,
+          "true_positive": 1295,
+          "precision": 0.9106891701828411,
+          "recall": 0.8815520762423418,
+          "f1": 0.8958837772397095
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 77,
+          "accuracy": 0.8651685393258427,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 90,
+          "accuracy": 0.9574468085106383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 80,
+          "accuracy": 0.9411764705882353,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 95,
+          "accuracy": 0.9693877551020408,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 64,
+          "accuracy": 0.8533333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 68,
+          "accuracy": 0.6868686868686869,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 73,
+          "accuracy": 0.8390804597701149,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 81,
+          "accuracy": 0.81,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 85,
+          "accuracy": 0.8762886597938144,
+          "parse_rate": 0.9896907216494846,
+          "invalid": 1
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 88,
+          "accuracy": 0.9565217391304348,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 77,
+          "accuracy": 0.7938144329896907,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 79,
+          "accuracy": 0.8061224489795918,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 93,
+          "accuracy": 0.9587628865979382,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 74,
+          "accuracy": 0.8505747126436781,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 56,
+          "accuracy": 0.6363636363636364,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 93,
+          "accuracy": 0.9789473684210527,
+          "parse_rate": 0.9894736842105263,
+          "invalid": 1
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 84,
+          "accuracy": 0.8484848484848485,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 83,
+          "accuracy": 0.9120879120879121,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 87,
+          "accuracy": 0.8969072164948454,
+          "parse_rate": 0.9896907216494846,
+          "invalid": 1
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 65,
+          "accuracy": 0.65,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 97,
+          "accuracy": 0.9897959183673469,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 81,
+          "accuracy": 0.8350515463917526,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 89,
+          "accuracy": 0.9270833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 89,
+          "accuracy": 0.9081632653061225,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 95,
+          "accuracy": 0.9595959595959596,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 73,
+          "accuracy": 0.8390804597701149,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 72,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 0.9876543209876543,
+          "invalid": 1
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 84,
+          "accuracy": 0.8842105263157894,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 81,
+          "accuracy": 0.8181818181818182,
+          "parse_rate": 0.98989898989899,
+          "invalid": 1
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 70,
+          "accuracy": 0.9459459459459459,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 79,
+          "accuracy": 0.8876404494382022,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 92,
+          "accuracy": 0.9583333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 89,
+          "accuracy": 0.9888888888888889,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 82,
+          "accuracy": 0.8541666666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 68,
+          "accuracy": 0.7010309278350515,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 89,
+          "accuracy": 0.9175257731958762,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 79,
+          "accuracy": 0.8586956521739131,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 59,
+          "accuracy": 0.7195121951219512,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 94,
+          "accuracy": 0.9494949494949495,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 84,
+          "accuracy": 0.875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 72,
+          "accuracy": 0.7912087912087912,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 71,
+          "accuracy": 0.7553191489361702,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 91,
+          "accuracy": 0.9285714285714286,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 39,
+          "accuracy": 0.9069767441860465,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 85,
+          "accuracy": 0.8585858585858586,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1064,
+          "B": 53,
+          "C": 40,
+          "D": 41,
+          "<invalid>": 2
+        },
+        "B": {
+          "A": 70,
+          "B": 1118,
+          "C": 67,
+          "D": 41,
+          "<invalid>": 0
+        },
+        "C": {
+          "A": 70,
+          "B": 61,
+          "C": 1186,
+          "D": 45,
+          "<invalid>": 3
+        },
+        "D": {
+          "A": 52,
+          "B": 51,
+          "C": 71,
+          "D": 1295,
+          "<invalid>": 0
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_no_tools_gpt_4p1mini/least_to_most",
+      "path": "outputs/mmlu_redux_ok_no_tools_gpt_4p1mini/least_to_most/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8883677298311444,
+      "parse_rate": 0.99906191369606,
+      "invalid_predictions": 5,
+      "macro_precision": 0.888396714978867,
+      "macro_recall": 0.888333161498722,
+      "macro_f1": 0.8881732175834128,
+      "balanced_accuracy": 0.888333161498722,
+      "weighted_precision": 0.8896967055424069,
+      "weighted_recall": 0.8883677298311444,
+      "weighted_f1": 0.8888543766802933,
+      "subject_macro_accuracy": 0.8874949523071521,
+      "subject_accuracy_std": 0.0687797965362188,
+      "subject_min_accuracy": 0.625,
+      "subject_max_accuracy": 1.0,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1262,
+          "true_positive": 1080,
+          "precision": 0.8557844690966719,
+          "recall": 0.9,
+          "f1": 0.8773354995938262
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1264,
+          "true_positive": 1129,
+          "precision": 0.8931962025316456,
+          "recall": 0.871141975308642,
+          "f1": 0.88203125
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1345,
+          "true_positive": 1208,
+          "precision": 0.8981412639405204,
+          "recall": 0.884981684981685,
+          "f1": 0.8915129151291513
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1454,
+          "true_positive": 1318,
+          "precision": 0.90646492434663,
+          "recall": 0.897208985704561,
+          "f1": 0.9018132056106739
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 77,
+          "accuracy": 0.8651685393258427,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 85,
+          "accuracy": 0.8585858585858586,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 90,
+          "accuracy": 0.9574468085106383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 78,
+          "accuracy": 0.9176470588235294,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 96,
+          "accuracy": 0.9795918367346939,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 63,
+          "accuracy": 0.84,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 0.98989898989899,
+          "invalid": 1
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 78,
+          "accuracy": 0.896551724137931,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 88,
+          "accuracy": 0.9072164948453608,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 86,
+          "accuracy": 0.9347826086956522,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 79,
+          "accuracy": 0.8144329896907216,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 82,
+          "accuracy": 0.8367346938775511,
+          "parse_rate": 0.9897959183673469,
+          "invalid": 1
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 92,
+          "accuracy": 0.9484536082474226,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 72,
+          "accuracy": 0.8275862068965517,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 55,
+          "accuracy": 0.625,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 91,
+          "accuracy": 0.9578947368421052,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 97,
+          "accuracy": 0.97,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 83,
+          "accuracy": 0.9120879120879121,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 97,
+          "accuracy": 0.97,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 86,
+          "accuracy": 0.8865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 96,
+          "accuracy": 0.9795918367346939,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 85,
+          "accuracy": 0.8762886597938144,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 90,
+          "accuracy": 0.9375,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 90,
+          "accuracy": 0.9183673469387755,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 94,
+          "accuracy": 0.9494949494949495,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 73,
+          "accuracy": 0.8390804597701149,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 75,
+          "accuracy": 0.9259259259259259,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 79,
+          "accuracy": 0.8315789473684211,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 84,
+          "accuracy": 0.8484848484848485,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 90,
+          "accuracy": 0.9375,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 97,
+          "accuracy": 0.97,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 90,
+          "accuracy": 1.0,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 83,
+          "accuracy": 0.8645833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 77,
+          "accuracy": 0.7938144329896907,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 88,
+          "accuracy": 0.9072164948453608,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 75,
+          "accuracy": 0.8426966292134831,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 79,
+          "accuracy": 0.8586956521739131,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 58,
+          "accuracy": 0.7073170731707317,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 95,
+          "accuracy": 0.9595959595959596,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 89,
+          "accuracy": 0.9270833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 73,
+          "accuracy": 0.8021978021978022,
+          "parse_rate": 0.989010989010989,
+          "invalid": 1
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 69,
+          "accuracy": 0.7340425531914894,
+          "parse_rate": 0.9893617021276596,
+          "invalid": 1
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 89,
+          "accuracy": 0.9081632653061225,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 40,
+          "accuracy": 0.9302325581395349,
+          "parse_rate": 0.9767441860465116,
+          "invalid": 1
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1080,
+          "B": 49,
+          "C": 33,
+          "D": 37,
+          "<invalid>": 1
+        },
+        "B": {
+          "A": 60,
+          "B": 1129,
+          "C": 53,
+          "D": 53,
+          "<invalid>": 1
+        },
+        "C": {
+          "A": 66,
+          "B": 44,
+          "C": 1208,
+          "D": 46,
+          "<invalid>": 1
+        },
+        "D": {
+          "A": 56,
+          "B": 42,
+          "C": 51,
+          "D": 1318,
+          "<invalid>": 2
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_no_tools_gpt_4p1mini/self_consistency",
+      "path": "outputs/mmlu_redux_ok_no_tools_gpt_4p1mini/self_consistency/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8395872420262664,
+      "parse_rate": 0.9966228893058161,
+      "invalid_predictions": 18,
+      "macro_precision": 0.8413718576106771,
+      "macro_recall": 0.8394338657354882,
+      "macro_f1": 0.8403048779720421,
+      "balanced_accuracy": 0.8394338657354882,
+      "weighted_precision": 0.8428412710508281,
+      "weighted_recall": 0.8395872420262664,
+      "weighted_f1": 0.8411162845690292,
+      "subject_macro_accuracy": 0.8394524328072841,
+      "subject_accuracy_std": 0.10981017727110659,
+      "subject_min_accuracy": 0.5,
+      "subject_max_accuracy": 0.9795918367346939,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1237,
+          "true_positive": 1013,
+          "precision": 0.8189167340339532,
+          "recall": 0.8441666666666666,
+          "f1": 0.8313500205170292
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1296,
+          "true_positive": 1075,
+          "precision": 0.8294753086419753,
+          "recall": 0.8294753086419753,
+          "f1": 0.8294753086419753
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1352,
+          "true_positive": 1141,
+          "precision": 0.8439349112426036,
+          "recall": 0.8358974358974359,
+          "f1": 0.8398969451601029
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1427,
+          "true_positive": 1246,
+          "precision": 0.8731604765241766,
+          "recall": 0.8481960517358748,
+          "f1": 0.8604972375690608
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 64,
+          "accuracy": 0.7191011235955056,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 89,
+          "accuracy": 0.9468085106382979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 79,
+          "accuracy": 0.9294117647058824,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 87,
+          "accuracy": 0.8787878787878788,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 90,
+          "accuracy": 0.9183673469387755,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 55,
+          "accuracy": 0.7333333333333333,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 78,
+          "accuracy": 0.8041237113402062,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 55,
+          "accuracy": 0.5555555555555556,
+          "parse_rate": 0.98989898989899,
+          "invalid": 1
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 78,
+          "accuracy": 0.896551724137931,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 72,
+          "accuracy": 0.72,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 80,
+          "accuracy": 0.8247422680412371,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 84,
+          "accuracy": 0.9130434782608695,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 74,
+          "accuracy": 0.7628865979381443,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 75,
+          "accuracy": 0.7653061224489796,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 72,
+          "accuracy": 0.7422680412371134,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 63,
+          "accuracy": 0.7241379310344828,
+          "parse_rate": 0.9655172413793104,
+          "invalid": 3
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 53,
+          "accuracy": 0.6022727272727273,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 91,
+          "accuracy": 0.9578947368421052,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 76,
+          "accuracy": 0.7676767676767676,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 83,
+          "accuracy": 0.9120879120879121,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 95,
+          "accuracy": 0.95,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 50,
+          "accuracy": 0.5,
+          "parse_rate": 0.86,
+          "invalid": 14
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 96,
+          "accuracy": 0.9795918367346939,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 63,
+          "accuracy": 0.6494845360824743,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 92,
+          "accuracy": 0.9583333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 78,
+          "accuracy": 0.7959183673469388,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 95,
+          "accuracy": 0.9595959595959596,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 71,
+          "accuracy": 0.8160919540229885,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 78,
+          "accuracy": 0.9629629629629629,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 83,
+          "accuracy": 0.8736842105263158,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 69,
+          "accuracy": 0.7752808988764045,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 94,
+          "accuracy": 0.9791666666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 86,
+          "accuracy": 0.9555555555555556,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 85,
+          "accuracy": 0.8854166666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 70,
+          "accuracy": 0.7216494845360825,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 87,
+          "accuracy": 0.8969072164948454,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 64,
+          "accuracy": 0.6956521739130435,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 56,
+          "accuracy": 0.6829268292682927,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 83,
+          "accuracy": 0.8645833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 73,
+          "accuracy": 0.8021978021978022,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 69,
+          "accuracy": 0.7340425531914894,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 93,
+          "accuracy": 0.9489795918367347,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 38,
+          "accuracy": 0.8837209302325582,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1013,
+          "B": 79,
+          "C": 58,
+          "D": 45,
+          "<invalid>": 5
+        },
+        "B": {
+          "A": 78,
+          "B": 1075,
+          "C": 72,
+          "D": 65,
+          "<invalid>": 6
+        },
+        "C": {
+          "A": 74,
+          "B": 75,
+          "C": 1141,
+          "D": 71,
+          "<invalid>": 4
+        },
+        "D": {
+          "A": 72,
+          "B": 67,
+          "C": 81,
+          "D": 1246,
+          "<invalid>": 3
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_no_tools_gpt_4p1mini/zero_shot",
+      "path": "outputs/mmlu_redux_ok_no_tools_gpt_4p1mini/zero_shot/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8403377110694183,
+      "parse_rate": 0.9949343339587242,
+      "invalid_predictions": 27,
+      "macro_precision": 0.8436889286813977,
+      "macro_recall": 0.8403904322488394,
+      "macro_f1": 0.8419200715946968,
+      "balanced_accuracy": 0.8403904322488394,
+      "weighted_precision": 0.8450462597414193,
+      "weighted_recall": 0.8403377110694183,
+      "weighted_f1": 0.8425695102427809,
+      "subject_macro_accuracy": 0.8401085885120767,
+      "subject_accuracy_std": 0.11354423945953993,
+      "subject_min_accuracy": 0.45,
+      "subject_max_accuracy": 0.9693877551020408,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1236,
+          "true_positive": 1017,
+          "precision": 0.8228155339805825,
+          "recall": 0.8475,
+          "f1": 0.8349753694581281
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1290,
+          "true_positive": 1077,
+          "precision": 0.8348837209302326,
+          "recall": 0.8310185185185185,
+          "f1": 0.8329466357308585
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1361,
+          "true_positive": 1147,
+          "precision": 0.8427626745040412,
+          "recall": 0.8402930402930403,
+          "f1": 0.8415260454878943
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1416,
+          "true_positive": 1238,
+          "precision": 0.8742937853107344,
+          "recall": 0.8427501701837985,
+          "f1": 0.8582322357019063
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 63,
+          "accuracy": 0.7078651685393258,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 90,
+          "accuracy": 0.9574468085106383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 79,
+          "accuracy": 0.9294117647058824,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 87,
+          "accuracy": 0.8787878787878788,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 56,
+          "accuracy": 0.7466666666666667,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 78,
+          "accuracy": 0.8041237113402062,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 55,
+          "accuracy": 0.5555555555555556,
+          "parse_rate": 0.9797979797979798,
+          "invalid": 2
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 78,
+          "accuracy": 0.896551724137931,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 72,
+          "accuracy": 0.72,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 84,
+          "accuracy": 0.9130434782608695,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 78,
+          "accuracy": 0.8041237113402062,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 76,
+          "accuracy": 0.7755102040816326,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 73,
+          "accuracy": 0.7525773195876289,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 61,
+          "accuracy": 0.7011494252873564,
+          "parse_rate": 0.9655172413793104,
+          "invalid": 3
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 47,
+          "accuracy": 0.5340909090909091,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 91,
+          "accuracy": 0.9578947368421052,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 76,
+          "accuracy": 0.7676767676767676,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 88,
+          "accuracy": 0.88,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 82,
+          "accuracy": 0.9010989010989011,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 95,
+          "accuracy": 0.95,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 83,
+          "accuracy": 0.8556701030927835,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 45,
+          "accuracy": 0.45,
+          "parse_rate": 0.79,
+          "invalid": 21
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 95,
+          "accuracy": 0.9693877551020408,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 65,
+          "accuracy": 0.6701030927835051,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 92,
+          "accuracy": 0.9583333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 79,
+          "accuracy": 0.8061224489795918,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 95,
+          "accuracy": 0.9595959595959596,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 70,
+          "accuracy": 0.8045977011494253,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 78,
+          "accuracy": 0.9629629629629629,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 82,
+          "accuracy": 0.8631578947368421,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 70,
+          "accuracy": 0.7865168539325843,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 93,
+          "accuracy": 0.96875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 86,
+          "accuracy": 0.9555555555555556,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 85,
+          "accuracy": 0.8854166666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 71,
+          "accuracy": 0.7319587628865979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 86,
+          "accuracy": 0.8865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 66,
+          "accuracy": 0.717391304347826,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 57,
+          "accuracy": 0.6951219512195121,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 92,
+          "accuracy": 0.9292929292929293,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 83,
+          "accuracy": 0.8645833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 72,
+          "accuracy": 0.7912087912087912,
+          "parse_rate": 0.989010989010989,
+          "invalid": 1
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 71,
+          "accuracy": 0.7553191489361702,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 38,
+          "accuracy": 0.8837209302325582,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1017,
+          "B": 73,
+          "C": 58,
+          "D": 44,
+          "<invalid>": 8
+        },
+        "B": {
+          "A": 73,
+          "B": 1077,
+          "C": 73,
+          "D": 67,
+          "<invalid>": 6
+        },
+        "C": {
+          "A": 71,
+          "B": 72,
+          "C": 1147,
+          "D": 67,
+          "<invalid>": 8
+        },
+        "D": {
+          "A": 75,
+          "B": 68,
+          "C": 83,
+          "D": 1238,
+          "<invalid>": 5
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_tools_gpt_4p1mini/debate",
+      "path": "outputs/mmlu_redux_ok_tools_gpt_4p1mini/debate/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8437148217636022,
+      "parse_rate": 1.0,
+      "invalid_predictions": 0,
+      "macro_precision": 0.8428080240630593,
+      "macro_recall": 0.8441124479693801,
+      "macro_f1": 0.8432094864760699,
+      "balanced_accuracy": 0.8441124479693801,
+      "weighted_precision": 0.844521410939651,
+      "weighted_recall": 0.8437148217636022,
+      "weighted_f1": 0.8438634642059434,
+      "subject_macro_accuracy": 0.8429865960981905,
+      "subject_accuracy_std": 0.10123659333453422,
+      "subject_min_accuracy": 0.5681818181818182,
+      "subject_max_accuracy": 0.9888888888888889,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1254,
+          "true_positive": 1021,
+          "precision": 0.8141945773524721,
+          "recall": 0.8508333333333333,
+          "f1": 0.8321108394458028
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1315,
+          "true_positive": 1093,
+          "precision": 0.8311787072243346,
+          "recall": 0.8433641975308642,
+          "f1": 0.8372271160474914
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1365,
+          "true_positive": 1158,
+          "precision": 0.8483516483516483,
+          "recall": 0.8483516483516483,
+          "f1": 0.8483516483516483
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1396,
+          "true_positive": 1225,
+          "precision": 0.8775071633237822,
+          "recall": 0.8339006126616746,
+          "f1": 0.8551483420593369
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 66,
+          "accuracy": 0.7415730337078652,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 89,
+          "accuracy": 0.9468085106382979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 78,
+          "accuracy": 0.9176470588235294,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 53,
+          "accuracy": 0.7066666666666667,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 77,
+          "accuracy": 0.7938144329896907,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 59,
+          "accuracy": 0.5959595959595959,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 75,
+          "accuracy": 0.8620689655172413,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 78,
+          "accuracy": 0.78,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 86,
+          "accuracy": 0.9347826086956522,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 71,
+          "accuracy": 0.7319587628865979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 77,
+          "accuracy": 0.7857142857142857,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 91,
+          "accuracy": 0.9381443298969072,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 62,
+          "accuracy": 0.7126436781609196,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 50,
+          "accuracy": 0.5681818181818182,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 89,
+          "accuracy": 0.9368421052631579,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 75,
+          "accuracy": 0.7575757575757576,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 86,
+          "accuracy": 0.945054945054945,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 86,
+          "accuracy": 0.8865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 58,
+          "accuracy": 0.58,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 94,
+          "accuracy": 0.9591836734693877,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 71,
+          "accuracy": 0.7319587628865979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 89,
+          "accuracy": 0.9270833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 83,
+          "accuracy": 0.8469387755102041,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 94,
+          "accuracy": 0.9494949494949495,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 69,
+          "accuracy": 0.7931034482758621,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 76,
+          "accuracy": 0.9382716049382716,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 83,
+          "accuracy": 0.8736842105263158,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 67,
+          "accuracy": 0.7528089887640449,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 83,
+          "accuracy": 0.8383838383838383,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 90,
+          "accuracy": 0.9375,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 89,
+          "accuracy": 0.9888888888888889,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 87,
+          "accuracy": 0.90625,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 69,
+          "accuracy": 0.711340206185567,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 71,
+          "accuracy": 0.797752808988764,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 69,
+          "accuracy": 0.75,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 51,
+          "accuracy": 0.6219512195121951,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 93,
+          "accuracy": 0.9393939393939394,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 83,
+          "accuracy": 0.8645833333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 75,
+          "accuracy": 0.8241758241758241,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 76,
+          "accuracy": 0.8085106382978723,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 88,
+          "accuracy": 0.8979591836734694,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 38,
+          "accuracy": 0.8837209302325582,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1021,
+          "B": 74,
+          "C": 58,
+          "D": 47,
+          "<invalid>": 0
+        },
+        "B": {
+          "A": 78,
+          "B": 1093,
+          "C": 62,
+          "D": 63,
+          "<invalid>": 0
+        },
+        "C": {
+          "A": 75,
+          "B": 71,
+          "C": 1158,
+          "D": 61,
+          "<invalid>": 0
+        },
+        "D": {
+          "A": 80,
+          "B": 77,
+          "C": 87,
+          "D": 1225,
+          "<invalid>": 0
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_tools_gpt_4p1mini/least_to_most",
+      "path": "outputs/mmlu_redux_ok_tools_gpt_4p1mini/least_to_most/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8530956848030019,
+      "parse_rate": 1.0,
+      "invalid_predictions": 0,
+      "macro_precision": 0.8522990362396757,
+      "macro_recall": 0.853460394898448,
+      "macro_f1": 0.8527186989990688,
+      "balanced_accuracy": 0.853460394898448,
+      "weighted_precision": 0.8534394398928863,
+      "weighted_recall": 0.8530956848030019,
+      "weighted_f1": 0.853116331137508,
+      "subject_macro_accuracy": 0.8527532417278151,
+      "subject_accuracy_std": 0.09635862097407213,
+      "subject_min_accuracy": 0.5353535353535354,
+      "subject_max_accuracy": 0.9797979797979798,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1259,
+          "true_positive": 1048,
+          "precision": 0.8324066719618745,
+          "recall": 0.8733333333333333,
+          "f1": 0.8523790158601057
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1289,
+          "true_positive": 1092,
+          "precision": 0.8471683475562451,
+          "recall": 0.8425925925925926,
+          "f1": 0.8448742746615087
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1341,
+          "true_positive": 1145,
+          "precision": 0.8538404175988069,
+          "recall": 0.8388278388278388,
+          "f1": 0.8462675535846267
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1441,
+          "true_positive": 1262,
+          "precision": 0.8757807078417765,
+          "recall": 0.8590878148400273,
+          "f1": 0.8673539518900344
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 61,
+          "accuracy": 0.6853932584269663,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 89,
+          "accuracy": 0.9468085106382979,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 77,
+          "accuracy": 0.9058823529411765,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 93,
+          "accuracy": 0.9489795918367347,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 56,
+          "accuracy": 0.7466666666666667,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 77,
+          "accuracy": 0.7938144329896907,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 53,
+          "accuracy": 0.5353535353535354,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 76,
+          "accuracy": 0.8735632183908046,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 74,
+          "accuracy": 0.74,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 83,
+          "accuracy": 0.8556701030927835,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 83,
+          "accuracy": 0.9021739130434783,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 76,
+          "accuracy": 0.7835051546391752,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 74,
+          "accuracy": 0.7551020408163265,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 86,
+          "accuracy": 0.8865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 62,
+          "accuracy": 0.7126436781609196,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 54,
+          "accuracy": 0.6136363636363636,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 86,
+          "accuracy": 0.9052631578947369,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 81,
+          "accuracy": 0.8181818181818182,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 84,
+          "accuracy": 0.9230769230769231,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 85,
+          "accuracy": 0.8762886597938144,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 68,
+          "accuracy": 0.68,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 93,
+          "accuracy": 0.9489795918367347,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 72,
+          "accuracy": 0.7422680412371134,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 91,
+          "accuracy": 0.9479166666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 80,
+          "accuracy": 0.8163265306122449,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 97,
+          "accuracy": 0.9797979797979798,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 73,
+          "accuracy": 0.8390804597701149,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 75,
+          "accuracy": 0.9259259259259259,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 85,
+          "accuracy": 0.8947368421052632,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 68,
+          "accuracy": 0.7640449438202247,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 91,
+          "accuracy": 0.9479166666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 95,
+          "accuracy": 0.95,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 88,
+          "accuracy": 0.9777777777777777,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 82,
+          "accuracy": 0.8541666666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 73,
+          "accuracy": 0.7525773195876289,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 84,
+          "accuracy": 0.865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 74,
+          "accuracy": 0.8043478260869565,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 58,
+          "accuracy": 0.7073170731707317,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 92,
+          "accuracy": 0.9292929292929293,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 88,
+          "accuracy": 0.9166666666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 73,
+          "accuracy": 0.8021978021978022,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 70,
+          "accuracy": 0.7446808510638298,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 92,
+          "accuracy": 0.9292929292929293,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 40,
+          "accuracy": 0.9302325581395349,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1048,
+          "B": 63,
+          "C": 48,
+          "D": 41,
+          "<invalid>": 0
+        },
+        "B": {
+          "A": 72,
+          "B": 1092,
+          "C": 70,
+          "D": 62,
+          "<invalid>": 0
+        },
+        "C": {
+          "A": 73,
+          "B": 71,
+          "C": 1145,
+          "D": 76,
+          "<invalid>": 0
+        },
+        "D": {
+          "A": 66,
+          "B": 63,
+          "C": 78,
+          "D": 1262,
+          "<invalid>": 0
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_tools_gpt_4p1mini/self_consistency",
+      "path": "outputs/mmlu_redux_ok_tools_gpt_4p1mini/self_consistency/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8455909943714822,
+      "parse_rate": 1.0,
+      "invalid_predictions": 0,
+      "macro_precision": 0.8453857452948943,
+      "macro_recall": 0.8456131756777037,
+      "macro_f1": 0.8448389568497374,
+      "balanced_accuracy": 0.8456131756777037,
+      "weighted_precision": 0.8469425423030665,
+      "weighted_recall": 0.8455909943714822,
+      "weighted_f1": 0.845644728904449,
+      "subject_macro_accuracy": 0.8453387791521292,
+      "subject_accuracy_std": 0.09995023978528277,
+      "subject_min_accuracy": 0.5454545454545454,
+      "subject_max_accuracy": 0.9795918367346939,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1310,
+          "true_positive": 1046,
+          "precision": 0.7984732824427481,
+          "recall": 0.8716666666666667,
+          "f1": 0.8334661354581673
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1239,
+          "true_positive": 1061,
+          "precision": 0.8563357546408394,
+          "recall": 0.8186728395061729,
+          "f1": 0.8370808678500987
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1295,
+          "true_positive": 1125,
+          "precision": 0.8687258687258688,
+          "recall": 0.8241758241758241,
+          "f1": 0.8458646616541353
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1486,
+          "true_positive": 1275,
+          "precision": 0.8580080753701211,
+          "recall": 0.8679373723621511,
+          "f1": 0.8629441624365483
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 65,
+          "accuracy": 0.7303370786516854,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 84,
+          "accuracy": 0.8484848484848485,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 88,
+          "accuracy": 0.9361702127659575,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 78,
+          "accuracy": 0.9176470588235294,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 88,
+          "accuracy": 0.8888888888888888,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 62,
+          "accuracy": 0.8266666666666667,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 82,
+          "accuracy": 0.845360824742268,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 56,
+          "accuracy": 0.5656565656565656,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 75,
+          "accuracy": 0.8620689655172413,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 69,
+          "accuracy": 0.69,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 83,
+          "accuracy": 0.8556701030927835,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 86,
+          "accuracy": 0.9347826086956522,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 75,
+          "accuracy": 0.7731958762886598,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 72,
+          "accuracy": 0.7346938775510204,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 89,
+          "accuracy": 0.9175257731958762,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 67,
+          "accuracy": 0.7701149425287356,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 48,
+          "accuracy": 0.5454545454545454,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 89,
+          "accuracy": 0.9368421052631579,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 74,
+          "accuracy": 0.7474747474747475,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 80,
+          "accuracy": 0.8791208791208791,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 85,
+          "accuracy": 0.8762886597938144,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 63,
+          "accuracy": 0.63,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 96,
+          "accuracy": 0.9795918367346939,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 73,
+          "accuracy": 0.7525773195876289,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 93,
+          "accuracy": 0.96875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 80,
+          "accuracy": 0.8163265306122449,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 93,
+          "accuracy": 0.9393939393939394,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 71,
+          "accuracy": 0.8160919540229885,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 77,
+          "accuracy": 0.9506172839506173,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 84,
+          "accuracy": 0.8842105263157894,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 85,
+          "accuracy": 0.8585858585858586,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 69,
+          "accuracy": 0.9324324324324325,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 69,
+          "accuracy": 0.7752808988764045,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 84,
+          "accuracy": 0.8484848484848485,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 92,
+          "accuracy": 0.9583333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 86,
+          "accuracy": 0.9555555555555556,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 84,
+          "accuracy": 0.875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 63,
+          "accuracy": 0.6494845360824743,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 81,
+          "accuracy": 0.8350515463917526,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 74,
+          "accuracy": 0.8314606741573034,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 69,
+          "accuracy": 0.75,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 58,
+          "accuracy": 0.7073170731707317,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 92,
+          "accuracy": 0.9292929292929293,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 85,
+          "accuracy": 0.8854166666666666,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 71,
+          "accuracy": 0.7802197802197802,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 73,
+          "accuracy": 0.776595744680851,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 92,
+          "accuracy": 0.9387755102040817,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 37,
+          "accuracy": 0.8604651162790697,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 85,
+          "accuracy": 0.8585858585858586,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1046,
+          "B": 67,
+          "C": 41,
+          "D": 46,
+          "<invalid>": 0
+        },
+        "B": {
+          "A": 92,
+          "B": 1061,
+          "C": 65,
+          "D": 78,
+          "<invalid>": 0
+        },
+        "C": {
+          "A": 92,
+          "B": 61,
+          "C": 1125,
+          "D": 87,
+          "<invalid>": 0
+        },
+        "D": {
+          "A": 80,
+          "B": 50,
+          "C": 64,
+          "D": 1275,
+          "<invalid>": 0
+        }
+      }
+    },
+    {
+      "name": "mmlu_redux_ok_tools_gpt_4p1mini/zero_shot",
+      "path": "outputs/mmlu_redux_ok_tools_gpt_4p1mini/zero_shot/predictions.jsonl",
+      "rows": 5330,
+      "classified_rows": 5330,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accuracy": 0.8440900562851782,
+      "parse_rate": 1.0,
+      "invalid_predictions": 0,
+      "macro_precision": 0.843619563541481,
+      "macro_recall": 0.8439539129067153,
+      "macro_f1": 0.8430875349501905,
+      "balanced_accuracy": 0.8439539129067153,
+      "weighted_precision": 0.8454857451312432,
+      "weighted_recall": 0.8440900562851782,
+      "weighted_f1": 0.8441342642984762,
+      "subject_macro_accuracy": 0.8439747495653956,
+      "subject_accuracy_std": 0.10027745531697194,
+      "subject_min_accuracy": 0.5340909090909091,
+      "subject_max_accuracy": 0.9795918367346939,
+      "per_class": [
+        {
+          "class": "A",
+          "support": 1200,
+          "predicted": 1317,
+          "true_positive": 1045,
+          "precision": 0.7934700075930144,
+          "recall": 0.8708333333333333,
+          "f1": 0.8303535955502582
+        },
+        {
+          "class": "B",
+          "support": 1296,
+          "predicted": 1231,
+          "true_positive": 1049,
+          "precision": 0.8521527213647441,
+          "recall": 0.8094135802469136,
+          "f1": 0.8302334784329245
+        },
+        {
+          "class": "C",
+          "support": 1365,
+          "predicted": 1304,
+          "true_positive": 1126,
+          "precision": 0.8634969325153374,
+          "recall": 0.8249084249084249,
+          "f1": 0.843761708505058
+        },
+        {
+          "class": "D",
+          "support": 1469,
+          "predicted": 1478,
+          "true_positive": 1279,
+          "precision": 0.8653585926928281,
+          "recall": 0.8706603131381893,
+          "f1": 0.8680013573125211
+        }
+      ],
+      "per_subject": [
+        {
+          "subject": "abstract_algebra",
+          "total": 89,
+          "correct": 64,
+          "accuracy": 0.7191011235955056,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "anatomy",
+          "total": 99,
+          "correct": 81,
+          "accuracy": 0.8181818181818182,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "astronomy",
+          "total": 94,
+          "correct": 87,
+          "accuracy": 0.925531914893617,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "business_ethics",
+          "total": 85,
+          "correct": 78,
+          "accuracy": 0.9176470588235294,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "clinical_knowledge",
+          "total": 99,
+          "correct": 89,
+          "accuracy": 0.898989898989899,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_biology",
+          "total": 98,
+          "correct": 93,
+          "accuracy": 0.9489795918367347,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_chemistry",
+          "total": 75,
+          "correct": 62,
+          "accuracy": 0.8266666666666667,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_computer_science",
+          "total": 97,
+          "correct": 79,
+          "accuracy": 0.8144329896907216,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_mathematics",
+          "total": 99,
+          "correct": 59,
+          "accuracy": 0.5959595959595959,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_medicine",
+          "total": 87,
+          "correct": 75,
+          "accuracy": 0.8620689655172413,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "college_physics",
+          "total": 100,
+          "correct": 72,
+          "accuracy": 0.72,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "computer_security",
+          "total": 97,
+          "correct": 81,
+          "accuracy": 0.8350515463917526,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "conceptual_physics",
+          "total": 92,
+          "correct": 86,
+          "accuracy": 0.9347826086956522,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "econometrics",
+          "total": 97,
+          "correct": 74,
+          "accuracy": 0.7628865979381443,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "electrical_engineering",
+          "total": 98,
+          "correct": 71,
+          "accuracy": 0.7244897959183674,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "elementary_mathematics",
+          "total": 97,
+          "correct": 87,
+          "accuracy": 0.8969072164948454,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "formal_logic",
+          "total": 87,
+          "correct": 69,
+          "accuracy": 0.7931034482758621,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "global_facts",
+          "total": 88,
+          "correct": 47,
+          "accuracy": 0.5340909090909091,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_biology",
+          "total": 95,
+          "correct": 92,
+          "accuracy": 0.968421052631579,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_chemistry",
+          "total": 99,
+          "correct": 73,
+          "accuracy": 0.7373737373737373,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_computer_science",
+          "total": 100,
+          "correct": 90,
+          "accuracy": 0.9,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_european_history",
+          "total": 91,
+          "correct": 80,
+          "accuracy": 0.8791208791208791,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_geography",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_government_and_politics",
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_macroeconomics",
+          "total": 97,
+          "correct": 84,
+          "accuracy": 0.865979381443299,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_mathematics",
+          "total": 100,
+          "correct": 62,
+          "accuracy": 0.62,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_microeconomics",
+          "total": 98,
+          "correct": 96,
+          "accuracy": 0.9795918367346939,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_physics",
+          "total": 97,
+          "correct": 73,
+          "accuracy": 0.7525773195876289,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_psychology",
+          "total": 96,
+          "correct": 92,
+          "accuracy": 0.9583333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_statistics",
+          "total": 98,
+          "correct": 82,
+          "accuracy": 0.8367346938775511,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_us_history",
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "high_school_world_history",
+          "total": 99,
+          "correct": 93,
+          "accuracy": 0.9393939393939394,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_aging",
+          "total": 87,
+          "correct": 70,
+          "accuracy": 0.8045977011494253,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "human_sexuality",
+          "total": 81,
+          "correct": 75,
+          "accuracy": 0.9259259259259259,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "international_law",
+          "total": 95,
+          "correct": 85,
+          "accuracy": 0.8947368421052632,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "jurisprudence",
+          "total": 99,
+          "correct": 87,
+          "accuracy": 0.8787878787878788,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "logical_fallacies",
+          "total": 74,
+          "correct": 70,
+          "accuracy": 0.9459459459459459,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "machine_learning",
+          "total": 89,
+          "correct": 69,
+          "accuracy": 0.7752808988764045,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "management",
+          "total": 99,
+          "correct": 85,
+          "accuracy": 0.8585858585858586,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "marketing",
+          "total": 96,
+          "correct": 93,
+          "accuracy": 0.96875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "medical_genetics",
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "miscellaneous",
+          "total": 90,
+          "correct": 86,
+          "accuracy": 0.9555555555555556,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_disputes",
+          "total": 96,
+          "correct": 84,
+          "accuracy": 0.875,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "moral_scenarios",
+          "total": 97,
+          "correct": 63,
+          "accuracy": 0.6494845360824743,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "nutrition",
+          "total": 97,
+          "correct": 83,
+          "accuracy": 0.8556701030927835,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "philosophy",
+          "total": 89,
+          "correct": 71,
+          "accuracy": 0.797752808988764,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "prehistory",
+          "total": 100,
+          "correct": 89,
+          "accuracy": 0.89,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_accounting",
+          "total": 92,
+          "correct": 72,
+          "accuracy": 0.782608695652174,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_law",
+          "total": 82,
+          "correct": 56,
+          "accuracy": 0.6829268292682927,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_medicine",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "professional_psychology",
+          "total": 96,
+          "correct": 86,
+          "accuracy": 0.8958333333333334,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "public_relations",
+          "total": 91,
+          "correct": 69,
+          "accuracy": 0.7582417582417582,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "security_studies",
+          "total": 94,
+          "correct": 71,
+          "accuracy": 0.7553191489361702,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "sociology",
+          "total": 98,
+          "correct": 90,
+          "accuracy": 0.9183673469387755,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "us_foreign_policy",
+          "total": 99,
+          "correct": 91,
+          "accuracy": 0.9191919191919192,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "virology",
+          "total": 43,
+          "correct": 38,
+          "accuracy": 0.8837209302325582,
+          "parse_rate": 1.0,
+          "invalid": 0
+        },
+        {
+          "subject": "world_religions",
+          "total": 99,
+          "correct": 86,
+          "accuracy": 0.8686868686868687,
+          "parse_rate": 1.0,
+          "invalid": 0
+        }
+      ],
+      "confusion_matrix": {
+        "A": {
+          "A": 1045,
+          "B": 69,
+          "C": 41,
+          "D": 45,
+          "<invalid>": 0
+        },
+        "B": {
+          "A": 100,
+          "B": 1049,
+          "C": 71,
+          "D": 76,
+          "<invalid>": 0
+        },
+        "C": {
+          "A": 97,
+          "B": 64,
+          "C": 1126,
+          "D": 78,
+          "<invalid>": 0
+        },
+        "D": {
+          "A": 75,
+          "B": 49,
+          "C": 66,
+          "D": 1279,
+          "<invalid>": 0
+        }
+      }
+    }
+  ]
+}

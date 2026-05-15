@@ -1,0 +1,98 @@
+{
+  "description": "Single comprehensive runtime ablation plan. Each run selects the relevant runtime(s) and only the knobs that apply to that runtime.",
+  "runs": [
+    {
+      "name": "zero_shot",
+      "strategies": ["zero_shot"]
+    },
+    {
+      "name": "self_consistency_n3_t0.7",
+      "strategies": ["self_consistency"],
+      "self_consistency_samples": 3,
+      "self_consistency_temperature": 0.7
+    },
+    {
+      "name": "self_consistency_n5_t0.7",
+      "strategies": ["self_consistency"],
+      "self_consistency_samples": 5,
+      "self_consistency_temperature": 0.7
+    },
+    {
+      "name": "react_steps4",
+      "strategies": ["react"],
+      "react_steps": 4,
+      "react_step_max_tokens": 512,
+      "react_observation_chars": 1800,
+      "tool_call_budget": 4,
+      "top_k": 3,
+      "pages": 3
+    },
+    {
+      "name": "retrieval_k3_p3",
+      "strategies": ["retrieval"],
+      "top_k": 3,
+      "pages": 3,
+      "tool_call_budget": 1
+    },
+    {
+      "name": "retrieval_k6_p5",
+      "strategies": ["retrieval"],
+      "top_k": 6,
+      "pages": 5,
+      "tool_call_budget": 1
+    },
+    {
+      "name": "retrieval_verify_k3_p3",
+      "strategies": ["retrieval_verify"],
+      "top_k": 3,
+      "pages": 3,
+      "tool_call_budget": 2
+    },
+    {
+      "name": "retrieval_verify_k6_p5",
+      "strategies": ["retrieval_verify"],
+      "top_k": 6,
+      "pages": 5,
+      "tool_call_budget": 2
+    },
+    {
+      "name": "reasoning_fallback_budget3",
+      "strategies": ["reasoning_fallback"],
+      "top_k": 3,
+      "pages": 3,
+      "tool_call_budget": 3
+    },
+    {
+      "name": "reasoning_fallback_budget6",
+      "strategies": ["reasoning_fallback"],
+      "top_k": 6,
+      "pages": 5,
+      "tool_call_budget": 6
+    },
+    {
+      "name": "debate_round1",
+      "strategies": ["debate"],
+      "debate_rounds": 1,
+      "debate_agent_max_tokens": 128,
+      "debate_judge_max_tokens": 16
+    },
+    {
+      "name": "debate_round2",
+      "strategies": ["debate"],
+      "debate_rounds": 2,
+      "debate_agent_max_tokens": 256,
+      "debate_judge_max_tokens": 32
+    },
+    {
+      "name": "debate_tools_round1",
+      "strategies": ["debate"],
+      "debate_use_tools": true,
+      "top_k": 3,
+      "pages": 3,
+      "tool_call_budget": 2,
+      "debate_rounds": 1,
+      "debate_agent_max_tokens": 128,
+      "debate_judge_max_tokens": 16
+    }
+  ]
+}
